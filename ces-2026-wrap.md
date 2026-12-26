@@ -62,4 +62,4 @@ The industry that emerges from this transition will look fundamentally different
 
 ---
 
-*What were your key takeaways from CES 2026? Reach out at [siteidea6@gmail.com](mailto:siteidea6@gmail.com)*
+*What were your key takeaways from CES 2026? Reach out at [feedback@thestreamic.in](mailto:feedback@thestreamic.in)*
